@@ -4,6 +4,11 @@
   padding: 2rem;
   text-align: center;
 }
+* {
+  button {
+  display: block;
+}
+}
 
 .logo {
   height: 6em;
