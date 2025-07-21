@@ -1,33 +1,26 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { useState, useRef } from 'react'
+import List from './List'
+
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [foods, setFoods] = useState([
+    { id: 1, title: 'Apple', price: 12 },
+    { id: 2, title: 'Orange', price: 7 },
+    { id: 3, title: 'Watermelon', price: 11 },
+    { id: 4, title: 'Pear', price: 6 },
+    { id: 5, title: 'Pineapple', price: 9 }
+  ])
+
+  const inputRef = useRef(null)
+  const focusInput = () => {
+    inputRef.current.focus()
+  }
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      <input ref={inputRef} type='text' />
+      <button onClick={focusInput}>FOCUS</button>
+      <List foods={foods} setFoods={setFoods} />
     </>
   )
 }
