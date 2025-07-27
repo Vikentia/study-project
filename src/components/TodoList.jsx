@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import style from '../App.module.scss'
+import TaskItem from './TaskItem';
 
 const TodoList = () => {
 
@@ -17,7 +18,7 @@ const TodoList = () => {
         <div className={style.block}>
             <p>Список задач</p>
             <ul>
-                {tasks.map((el, i) => <li key={i}>{el}</li>)}
+                {tasks.map((task, i) => <TaskItem key={i} task={task}/>)}
                 <button onClick={addTask}>Добавить задачу</button>
                 <button onClick={deleteLastTask}>Удалить последнюю задачу</button>
             </ul>

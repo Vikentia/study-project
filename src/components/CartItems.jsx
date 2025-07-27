@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import style from '../App.module.scss'
+import CartItem from './CartItem';
 
 const CartItems = () => {
 
@@ -24,12 +25,10 @@ const CartItems = () => {
     return (
         <div className={`${style.block} ${style.cartItems}`}>
             <p>Корзина товаров</p>
-            {cart.map((el,ind) => {
+            {cart.map((el) => {
                 return (
-                    <div key={ind} className={style.cart}>
-                        <p>{el.title} (Количество: {el.count} )</p>
-                        <button onClick={() => increaseItem(el.id)}>+1</button>
-                        <button onClick={() => deleteItem(el.id)}>Удалить</button>
+                    <div key={el.id} className={style.cart}>
+                        <CartItem el={el} increaseItem={increaseItem} deleteItem={deleteItem} />
                     </div>
                 )
             })}
