@@ -1,0 +1,48 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.dark {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+.block {
+  border: 1px solid black;
+  width: 500px;
+  text-align: center;
+  display: block;
+  margin: 15px;
+}
+
+.cartItems {
+  p {
+    display: inline
+  }
+}
+
+.cart {
+  text-align: left;
+  padding-left: 15px;
+
+  button {
+    border: 1px solid black;
+    margin: 10px 0 5px 20px;
+    padding: 5px;
+
+  }
+}
