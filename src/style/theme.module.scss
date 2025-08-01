@@ -1,0 +1,15 @@
+$light-bg: #ffffff;
+$light-font: #000000;
+
+$dark-bg: #1e1e1e;
+$dark-font: #ffffff;
+
+.theme-light {
+    background-color: $light-bg;
+    color: $light-font;
+}
+
+.theme-dark {
+    background-color: $dark-bg;
+    color: $dark-font;
+}
